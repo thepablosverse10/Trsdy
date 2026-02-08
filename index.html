@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: #f8f4f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .page {
+      display: none;
+      padding: 20px;
+      max-width: 600px;
+    }
+
+    .active {
+      display: block;
+    }
+
+    button {
+      padding: 12px 28px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      background: #b30059;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .box {
+      border: 2px solid #b30059;
+      padding: 20px;
+      border-radius: 10px;
+      background: white;
+    }
+
+    textarea {
+      width: 100%;
+      height: 80px;
+      margin-top: 15px;
+      padding: 10px;
+      font-size: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      resize: none;
+    }
+
+    .bold {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <div class="page active" id="page1">
+    <h2>Let’s do this</h2>
+    <button onclick="goNext()">Click</button>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page" id="page2">
+    <div class="box">
+      <p><strong>To the Guy</strong></p>
+
+      <p>
+        Who stood with me in the storm, who choose to heal what he hasn’t caused,  
+        loved me like a baby, learning every day my ways of life,  
+        the guy who treats me the gentlest.
+      </p>
+
+      <p class="bold">Will you be my forever?!</p>
+      <p class="bold">My special person. For life.</p>
+
+      <form action="mailto:kunjan21098@gmail.com" method="post" enctype="text/plain">
+        <textarea name="Answer" placeholder="Write your answer here (two lines)..."></textarea>
+        <br><br>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function goNext() {
+      document.getElementById("page1").classList.remove("active");
+      document.getElementById("page2").classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
